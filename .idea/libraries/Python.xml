@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Python">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/opengeo.zip!/" />
+      <root url="jar://$PROJECT_DIR$/littlelemon.zip!/" />
+      <root url="jar://$PROJECT_DIR$/tracks.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
